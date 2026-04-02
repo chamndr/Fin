@@ -1,0 +1,11 @@
+.banner {
+  color: white;
+  text-align: center;
+  padding: 150px 0;
+  background-size: cover;
+  background-position: center;
+  
+  background-color: #333;
+  
+  background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url("../../background.jpg");
+}

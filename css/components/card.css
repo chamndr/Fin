@@ -1,0 +1,43 @@
+card.css
+
+.cards {
+  display: flex;
+  flex-wrap: wrap; /* Permet aux cartes de passer à la ligne sur mobile */
+  justify-content: center;
+  gap: 20px; /* Espace entre les cartes */
+  padding: 30px 0;
+}
+
+.card {
+  flex-basis: 300px; /* Largeur de base */
+  flex-grow: 1;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden; /* Pour que l'image ne dépasse pas des coins arrondis */
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Petit effet au survol */
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* L'image remplit le cadre sans se déformer */
+}
+
+.card-infos {
+  padding: 20px;
+}
+
+.card-infos h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.card-infos p {
+  color: #666;
+  font-size: 14px;
+}
